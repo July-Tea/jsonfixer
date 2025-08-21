@@ -9,6 +9,7 @@ repository = "https://github.com/July-Tea/jsonfixer"
 keywords = ["json", "repair", "llm", "parser", "fix"]
 categories = ["parser-implementations", "text-processing"]
 readme = "README.md"
+exclude = ["tests/*"]
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
